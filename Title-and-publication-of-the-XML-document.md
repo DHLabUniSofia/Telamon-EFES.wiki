@@ -15,3 +15,6 @@ _Examples:_
 
 > <title xml:lang="bg">Граничен камък на Бендипара от Строево</title>
 >  <title xml:lang="en">Boundary marker of Bendipara from Stroevo</title>      
+
+`<title xml:lang="bg"></title><!-- Заглавие -->
+                <title xml:lang="en"></title>`
