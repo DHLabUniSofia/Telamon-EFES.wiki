@@ -25,3 +25,18 @@ _Examples:_
 
 `<title xml:lang="bg">Посвещение на Асклепий от Баткун от Флавий Априлий</title>`
  `<title xml:lang="en">Dedication to Asclepius  from Batkun by Flavius Aprilis</title>`
+
+## 2. Editors of the document
+
+The principal editor(s) which have to be mentioned in this part of the file are the scholars that have studied and published the source inscription or have revised and corrected previous publications of it. This will almost always be Georgi Mihailov, the publisher of _Inscriptiones Graecae in Bulgaria repertae_, and on many occasions Nikolay Sharankov who has corrected many of Mihailov's readings and published many new inscriptions in the last years. Sometimes the main publisher of some epigraphic collections from the excavations of a particular place will be different from Mihailov: e.g. Velizar Velkov for Cabyle.
+
+_Examples:_
+
+` <editor>`
+                    `<persName xml:lang="bg">Георги Михайлов</persName>`
+                    `<persName xml:lang="en">Georgi Mihailov</persName>`
+                `</editor>`
+                `<editor>`
+                    `<persName xml:lang="bg">Николай Шаранков</persName>`
+                    `<persName xml:lang="en">Nikolay Sharankov</persName>`
+                `</editor> `   
