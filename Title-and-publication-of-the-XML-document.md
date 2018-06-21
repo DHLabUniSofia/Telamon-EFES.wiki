@@ -13,8 +13,15 @@ The title of the inscription consists of a description of the document type take
 
 _Examples:_   
 
-`<title xml:lang="bg">Граничен камък на Бендипара от Строево</title>
-<title xml:lang="en">Boundary marker of Bendipara from Stroevo</title>`   
+`<title xml:lang="bg">Граничен камък на Бендипара от Строево</title>`
+`<title xml:lang="en">Boundary marker of Bendipara from Stroevo</title>   `
 
-`<title xml:lang="bg">Надгробен надпис на Емилий И сабина</title>
- <title xml:lang="en">Funerary inscription of Aemilius and Sabina</title>`
+***
+
+`<title xml:lang="bg">Надгробен надпис на Емилий и Сабина</title>`
+ `<title xml:lang="en">Funerary inscription of Aemilius and Sabina</title>`
+
+***
+
+`<title xml:lang="bg">Посвещение на Асклепий от Баткун от Флавий Априлий</title>`
+ `<title xml:lang="en">Dedication to Asclepius  from Batkun by Flavius Aprilis</title>`
