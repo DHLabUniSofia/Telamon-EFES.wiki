@@ -33,10 +33,17 @@ The principal editor(s) which have to be mentioned in this part of the file are 
 _Examples:_
 
 ` <editor>`
-                    `<persName xml:lang="bg">Георги Михайлов</persName>`
-                    `<persName xml:lang="en">Georgi Mihailov</persName>`
-                `</editor>`
-                `<editor>`
-                    `<persName xml:lang="bg">Николай Шаранков</persName>`
-                    `<persName xml:lang="en">Nikolay Sharankov</persName>`
-                `</editor> `   
+
+`<persName xml:lang="bg">Георги Михайлов</persName>`
+
+`<persName xml:lang="en">Georgi Mihailov</persName>`
+
+`</editor>`
+
+`<editor>`
+
+`<persName xml:lang="bg">Николай Шаранков</persName>`
+
+`<persName xml:lang="en">Nikolay Sharankov</persName>`
+
+`</editor> `   
