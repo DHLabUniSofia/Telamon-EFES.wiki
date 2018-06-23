@@ -78,9 +78,12 @@ The continuous numeration throughout the corpus is as follows:
 **volume IV: 1902 to 2353**
 
 _IGBulg_'s volume V with the _addenda et corrigenda_ to the corpus has its own numeration which is not taken into account in the Telamon collection. However, the original volumes are supplemented in the Telamon collection by the additions and corrections from vol. V as well as from publications elsewhere. The supplemented monuments receive their numbers in the following way. The Roman numeral from I to IV remains according to the original territorial division of the corpus. Then the old inscriptions, revised or not, follow the original numbering by Georgi Mihailov and the new inscriptions receive numeration in addition to the original numbering.
+
 For example, the first new inscription added to the original corpus from the region of the Black Sea colonies should be given the ID no. **I.480** (and it will differ from the original inscription _IGBulg_ 480 which will be given the ID no. **II.480**).
+
 The ID number is encoded in the following way:
 
 `<idno type="filename">Ι.480</idno>`
 
+All the information about the publications having served as a basis for the XML document are described elsewhere in the Bibliography section. Τhe original publication or corpus from where the inscription is taken, together with other publications and revisions of it, are described separately in the Bibliography section.  
          
