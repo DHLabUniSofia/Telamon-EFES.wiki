@@ -85,5 +85,5 @@ The ID number is encoded in the following way:
 
 `<idno type="filename">Ι.480</idno>`
 
-All the information about the publications having served as a basis for the XML document are described elsewhere in the Bibliography section. Τhe original publication or corpus from where the inscription is taken, together with other publications and revisions of it, are described separately in the Bibliography section.  
+All the information about the publications having served as a basis for the XML document are described elsewhere in the Bibliography section. Τhe original publication or corpus from where the inscription is taken, together with other publications and revisions of it, are described separately in the [Bibliography](https://github.com/polinayordanova/Telamon-EFES/wiki/Apparatus,-translations,-commentary-and-bibliography) section.  
          
