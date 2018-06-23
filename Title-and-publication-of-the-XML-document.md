@@ -68,4 +68,7 @@ Each XML record has an identification number as well. We follow the territorial 
 
 The Roman numeral is followed by an Arabic number according to the numeration in _IGBulg_: **I.367, II.774, III.958**, etc. 
 The numeration in the corpus is as follows:
+
 **volume I : 1 to 479**
+
+**volume II : 480 to 877**
