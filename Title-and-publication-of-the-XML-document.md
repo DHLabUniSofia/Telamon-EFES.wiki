@@ -81,6 +81,6 @@ _IGBulg_'s volume V with the _addenda et corrigenda_ to the corpus has its own n
 For example, the first new inscription added to the original corpus from the region of the Black Sea colonies should be given the ID no. **I.480** (and it will differ from the original inscription _IGBulg_ 480 which will be given the ID no. **II.480**).
 The ID number is encoded in the following way:
 
-`<idno type="filename"></idno>`
+`<idno type="filename">Ι.480</idno>`
 
          
