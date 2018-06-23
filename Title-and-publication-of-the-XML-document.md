@@ -59,10 +59,13 @@ _Examples:_
 Each XML record has an identification number as well. We follow the territorial division of _Inscriptiones Graecae in Bulgaria repertae_ and the first part of each ID is a Roman numeral according to the corresponding volume of _IGBulg_:
 
 **I - the Greek colonies on the Black Sea coast and their territories**
+
 **II - inscriptions between the Danube and the Balkan mountains**
+
 **III - inscriptions between the Balkan mountains and the Rhodope mountains and Strandzha**
+
 **IV - inscriptions from the region of Serdica (Sofia) and the valleys of Strymon and Nestos**
 
 The Roman numeral is followed by an Arabic number according to the numeration in _IGBulg_: **I.367, II.774, III.958**, etc. 
 The numeration in the corpus is as follows:
-**volume I : 1 to 479 **
+**volume I : 1 to 479**
