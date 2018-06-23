@@ -34,16 +34,35 @@ _Examples:_
 
 ` <editor>`
 
-`<persName xml:lang="bg">Георги Михайлов</persName>`
+   `<persName xml:lang="bg">Георги Михайлов</persName>`
 
-`<persName xml:lang="en">Georgi Mihailov</persName>`
+   `<persName xml:lang="en">Georgi Mihailov</persName>`
 
 `</editor>`
 
 `<editor>`
 
-`<persName xml:lang="bg">Николай Шаранков</persName>`
+   `<persName xml:lang="bg">Николай Шаранков</persName>`
 
-`<persName xml:lang="en">Nikolay Sharankov</persName>`
+   `<persName xml:lang="en">Nikolay Sharankov</persName>`
 
 `</editor> `   
+
+## 3. Publication of the document
+
+Τhe publisher of the XML document is always the Telamon project. The current year is also explicitly stated:
+
+`<publicationStmt>`
+   `<authority>Telamon Project</authority>`
+   `<date>2018</date> `
+
+Each XML record has an identification number as well. We follow the territorial division of _Inscriptiones Graecae in Bulgaria repertae_ and the first part of each ID is a Roman numeral according to the corresponding volume of _IGBulg_:
+
+**I - the Greek colonies on the Black Sea coast and their territories**
+**II - inscriptions between the Danube and the Balkan mountains**
+**III - inscriptions between the Balkan mountains and the Rhodope mountains and Strandzha**
+**IV - inscriptions from the region of Serdica (Sofia) and the valleys of Strymon and Nestos**
+
+The Roman numeral is followed by an Arabic number according to the numeration in _IGBulg_: **I.367, II.774, III.958**, etc. 
+The numeration in the corpus is as follows:
+**volume I : 1 to 479 **
