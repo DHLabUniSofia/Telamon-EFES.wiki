@@ -5,7 +5,7 @@ The points that need to be expressly clarified in addition to the general EpiDoc
 ## 1. Tokenising and lemmatising
 
 Every single word form in the Greek original text except the personal names and the place names needs to be tokenised. 
-This is done with the **<w>** tag. For example:
+This is done with the **< w >** tag. For example:
 
 `<w>ἡγεμονεύοντος</w>`
 
