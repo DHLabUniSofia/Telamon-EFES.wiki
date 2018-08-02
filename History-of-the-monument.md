@@ -38,11 +38,11 @@ becomes
 
 Sometimes, an editor of an inscription gives a date such as "the first half of the I c. CE". This is encoded in the following way:
 
-_the first half of the I c. CE_ : `<origDate notBefore="0100" notAfter="0149" cert="low"></origDate>`
+_the first half of the II c. CE_ : `<origDate notBefore="0100" notAfter="0149" cert="low"></origDate>`
 
 and, respectively,
 
-_the second half of the I c. CE_ : `<origDate notBefore="0150" notAfter="0199" cert="low"></origDate>` 
+_the second half of the II c. CE_ : `<origDate notBefore="0150" notAfter="0199" cert="low"></origDate>` 
 
 [The EAGLE controlled vocabulary](https://www.eagle-network.eu/voc/dates.html) for dates also provides options for more detailed descriptions. According to them, we can encode different more exact periods in the following way:
 
