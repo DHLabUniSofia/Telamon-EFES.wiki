@@ -14,5 +14,6 @@ The Guide contains the following sections:
 6. [Encoding the Greek text](https://github.com/polinayordanova/Telamon-EFES/wiki/Encoding-the-Greek-text).
 7. [Encoding personal names](https://github.com/polinayordanova/Telamon-EFES/wiki/Encoding-personal-names).
 8. [Encoding place names](https://github.com/polinayordanova/Telamon-EFES/wiki/Encoding-personal-names).
-9. [Apparatus, translations, commentary and bibliography](https://github.com/polinayordanova/Telamon-EFES/wiki/Apparatus,-translations,-commentary-and-bibliography).   
+9. [Apparatus, translations, commentary and bibliography](https://github.com/polinayordanova/Telamon-EFES/wiki/Apparatus,-translations,-commentary-and-bibliography).
+10. [Authority lists](https://github.com/DHLabUniSofia/Telamon-EFES/wiki/Authority-lists)
   
