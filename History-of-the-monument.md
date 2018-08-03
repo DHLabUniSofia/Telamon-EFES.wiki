@@ -2,25 +2,26 @@
 
 In the Telamon template, the metadata contained in the `history` element are distributed within several subelements:
 
-- `<origin>` describing 
-  the findspot under the `<origPlace>` subelement which contains a _@ref_ attribute with a value referring to an ID of a 
-  place in the `listPlaces.xml` authority list (the `listPlaces.xml` authority list should, on its part, contain a 
-  reference to a stable URI in a gazeteer such as [Pleiades](https://pleiades.stoa.org/); see the [Authority lists] 
- (https://github.com/DHLabUniSofia/Telamon-EFES/wiki/Authority-lists) section for further details);
+- `<origin>` describing
+ 
+  the place of origin of the monument (coinciding or not with the findspot) under the `<origPlace>` subelement which 
+  contains a _@ref_ attribute with a value referring to an ID of a place in the `listPlaces.xml` authority list (the 
+  `listPlaces.xml` authority list should, on its part, contain a reference to a stable URI in a gazeteer such as 
+ [Pleiades](https://pleiades.stoa.org/); see the [Authority lists](https://github.com/DHLabUniSofia/Telamon-EFES/wiki/Authority-lists) section for further details);
 
   the date of the origin of the monument, if suggested by an editor, under the <origDate> subelement for which see below;
 
   both these origin elements also contain a plane prose description in Bulgarian and English:
     `  <seg xml:lang="bg"></seg>`
     `<seg xml:lang="en"></seg>`
-                           
+
+- `<provenance type="found">` describing the findspot of the monument (which may or may not coincide with the place of origin) and referring under the `<placeName>`element to an ID in `listPlaces.xml`; in the cases when the monuments originates from the same place where it is found, the two references coincide but they should be explicitly repeated in both elements
+
+- `<provenance type="observed">` describing the
+
+                             
                                
-                            </origPlace>
-                            <origDate><!-- приема @notBefore заедно с @notAfter, ако имаме датировка по години на управление на император или посочен век (виж бележки как се бележат вековете), както и @when във формат година-месец-дата -->
-                                <seg xml:lang="bg"></seg>
-                                <seg xml:lang="en"></seg>
-                            </origDate>
-                        </origin>
+                           
 
 
 
