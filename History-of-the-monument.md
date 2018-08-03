@@ -3,10 +3,18 @@
 In the Telamon template, the metadata contained in the `history` element are distributed within several subelements:
 
 - `<origin>` describing 
-* the findspot under the <origPlace> 
-                            <origPlace ref="origloc.xml#"><!-- добави в @ref след # съответното id от origloc.xml; съдържание на елемента - с думи -->
-                                <seg xml:lang="bg"></seg>
-                                <seg xml:lang="en"></seg>
+  the findspot under the `<origPlace>` subelement which contains a _@ref_ attribute with a value referring to an ID of a 
+  place in the `listPlaces.xml` authority list (the `listPlaces.xml` authority list should, on its part, contain a 
+  reference to a stable URI in a gazeteer such as [Pleiades](https://pleiades.stoa.org/); see the [Authority lists] 
+ (https://github.com/DHLabUniSofia/Telamon-EFES/wiki/Authority-lists) section for further details);
+
+  the date of the origin of the monument, if suggested by an editor, under the <origDate> subelement for which see below;
+
+  both these origin elements also contain a plane prose description in Bulgarian and English:
+    `  <seg xml:lang="bg"></seg>`
+    `<seg xml:lang="en"></seg>`
+                           
+                               
                             </origPlace>
                             <origDate><!-- приема @notBefore заедно с @notAfter, ако имаме датировка по години на управление на император или посочен век (виж бележки как се бележат вековете), както и @when във формат година-месец-дата -->
                                 <seg xml:lang="bg"></seg>
