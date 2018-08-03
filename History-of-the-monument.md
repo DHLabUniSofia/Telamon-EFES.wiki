@@ -53,6 +53,10 @@ _the beginning of the II c. CE_ : `<origDate notBefore="0100" notAfter="0109"></
 - same for the end of a century:
 _the end of the II c. CE_ : `<origDate notBefore="0190" notAfter="0199"></origDate>`
 
+- we can also have a combined dating such as:
+
+_the end of II and the beginning of III c. CE_ : `<origDate notBefore="0190" notAfter="0209"></origDate>`
+
 - the quarters:
 
 _the first quarter of the II c. CE_ : `<origDate notBefore="0100" notAfter="0124"></origDate>`
@@ -73,17 +77,6 @@ _earlier II c. CE_ : `<origDate notBefore="0100" notAfter="0114"></origDate>`
 _later II c. CE_ : `<origDate notBefore="0185" notAfter="0199"></origDate>`
 
 It is highly improbable, however, for a publication in Bulgarian or Latin to use equivalent wording in these two languages.
-
-The begining and the end of a century are taken to be equivalent of their first and last decades and are encoded as follows:
-
-_the beginning of II c. CE_ : `<origDate notBefore="0100" notAfter="0109"></origDate>`
-
-_later II c. CE_ : `<origDate notBefore="0190" notAfter="0199"></origDate>`
-
-We can also have a combined dating such as:
-
-_the end of II and the beginning of III c. CE_ : `<origDate notBefore="0190" notAfter="0209"></origDate>`
- 
     
 
 
