@@ -1,6 +1,6 @@
 ## 1. Elements describing the history of the monument
 
-In the Telamon template, the metadata contained in the `history` element are distributed within several subelements:
+In the Telamon template, the metadata contained in the `history` element are distributed into several subelements:
 
 - `<origin>` describing
  
