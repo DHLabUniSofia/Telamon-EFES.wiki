@@ -9,7 +9,7 @@ In the Telamon template, the metadata contained in the `history` element are dis
   `listPlaces.xml` authority list should, on its part, contain a reference to a stable URI in a gazeteer such as 
  [Pleiades](https://pleiades.stoa.org/); see the [Authority lists](https://github.com/DHLabUniSofia/Telamon-EFES/wiki/Authority-lists) section for further details);
 
-  the date of the origin of the monument, if suggested by an editor, under the <origDate> subelement for which see below;
+  the date of the origin of the monument, if suggested by an editor, under the `<origDate>` subelement for which see below;
 
   both these origin elements also contain a plane prose description in Bulgarian and English:
     `  <seg xml:lang="bg"></seg>`
